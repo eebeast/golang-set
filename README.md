@@ -243,3 +243,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Author
 
 [eebeast](https://github.com/eebeast)
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `go.mod` | Go module and dependencies |
+| `set.go` | Source code |
+| `set_test.go` | Source code |
